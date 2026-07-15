@@ -56,7 +56,7 @@ python sql/03_run_queries.py
   opportunity for the majority single- or low-frequency buyers
 
 ## Dashboard
-![Dashboard](powerbi/dashboard_screenshot.png)
+![Dashboard](dashboard_screenshot.png)
 
 The dashboard includes:
 - Monthly revenue trend (line chart)
